@@ -1,0 +1,76 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Arial', sans-serif;
+
+}
+
+body {
+  line-height: 1.6;
+  color: #fff;
+  background-color: #111;
+}
+
+.hero {
+  background-image:  url(https://cf-img-a-in.tosshub.com/sites/visualstory/wp/2024/07/opener-w-Bugatti-3.webp?size=*:675);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 0;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.buttons .btn {
+  display: inline-block;
+  padding: 12px 25px;
+  margin: 0 10px;
+  background: #e60000;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background;
+}
+
+.buttons .btn:hover {
+  background: #ff1a1a;
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+section#about,
+section#services {
+  background: #222;
+  color: #eee;
+}
